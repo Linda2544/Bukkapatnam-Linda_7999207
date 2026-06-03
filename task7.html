@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+
+        function videoReady() {
+            alert("Video ready to play");
+        }
+
+        window.onbeforeunload = function() {
+            return "Form is unfinished!";
+        }
+
+    </script>
+</head>
+
+<body>
+
+<video width="400" controls oncanplay="videoReady()">
+    <source src="promo.mp4" type="video/mp4">
+</video>
+
+</body>
+</html>
